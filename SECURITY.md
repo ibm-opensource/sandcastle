@@ -1,17 +1,14 @@
 # Security Policy
 
-## Supported Versions
+## Security Vulnerability Reporting
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+> [!IMPORTANT]
+> **Please do not report security vulnerabilities through public GitHub issues.**
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+You may submit a report privately using the "Report a vulnerability" function of the "Security and quality" tab (or just above this text if you're already there).
 
-## Reporting a Vulnerability
+See [Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately) for full instructions.
 
-To report a security issue, please email $VMTalias with a description of the issue, the steps you took to create the issue, affected versions, and if known, mitigations for the issue. Our vulnerability management team will acknowledge receiving your email within 3 working days. This project follows a 90 day disclosure timeline.
+## Contact
+
+For non-security questions, use normal issue templates. For **security**, use the "Report a vulnerability" function discussed above.
